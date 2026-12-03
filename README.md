@@ -1,5 +1,10 @@
 # The World in One Day — Thursday 3 December 2026
 
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/Huntter12/news-image-20261203-entry-v2/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/Huntter12/news-image-20261203-entry-v2/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 **news-image-20261203 · v2** — a newspaper front page that sums up
 Thursday 3 December 2026 in one image: **35 verified stories, 8
 regions, 23 drawn scenes** (3 pictured leads + 20 pictured briefs),
